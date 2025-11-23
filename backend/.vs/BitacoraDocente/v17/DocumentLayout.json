@@ -1,0 +1,967 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\Navbar.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\hooks\\useCompetencia.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\data\\competencia.fake.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\data\\cursos.fake.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.intercambio\\dto\\asistenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|solutionrelative:bitacoradocente.intercambio\\dto\\asistenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaListPage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\LoadingPage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\app\\router.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\extensiones\\asistenciaextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\extensiones\\asistenciaextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\iasistenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\iasistenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\implementacion\\asistenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\implementacion\\asistenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\configuracionbd\\asistenciabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\configuracionbd\\asistenciabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\modelo\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\modelo\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaEditPage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaCreatePage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\api\\competencia.keys.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\api\\competencia.api.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\extensiones\\competenciaextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\extensiones\\competenciaextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.intercambio\\dto\\competenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|solutionrelative:bitacoradocente.intercambio\\dto\\competenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\implementacion\\competenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\implementacion\\competenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\icompetenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\icompetenciaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\controllers\\competenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\controllers\\competenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\controllers\\asistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\controllers\\asistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\implementacion\\unidaddidacticaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\implementacion\\unidaddidacticaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\Sidebar.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\extensiones\\planificacionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\extensiones\\planificacionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\extensiones\\unidaddidacticaextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\extensiones\\unidaddidacticaextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudianteEditPage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantesListPage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\ErrorPage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePanelPage.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\ObservacionesSection.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\AsistenciaSection.tsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\NotasSection.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\DatosGenerales.tsx||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\hooks\\useAsistencia.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\hooks\\useNotas.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\api\\asistencia.api.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\api\\notas.api.ts||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\controllers\\observacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\controllers\\observacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\implementacion\\estudianteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\implementacion\\estudianteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\modelo\\unidaddidactica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\modelo\\unidaddidactica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\modelo\\planificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\modelo\\planificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.intercambio\\dto\\planificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|solutionrelative:bitacoradocente.intercambio\\dto\\planificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\implementacion\\planificacionservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\implementacion\\planificacionservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\configuracionbd\\unidaddidacticabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\configuracionbd\\unidaddidacticabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\controllers\\unidaddidacticacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\controllers\\unidaddidacticacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.api\\controllers\\planificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECCBCBD1-A481-4731-9513-46C7F0F6CAF4}|BitacoraDocente.API\\BitacoraDocente.API.csproj|solutionrelative:bitacoradocente.api\\controllers\\planificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\iunidaddidacticaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\iunidaddidacticaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\servicios\\iestudianteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\servicios\\iestudianteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\configuracionbd\\areacurricularbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\configuracionbd\\areacurricularbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\configuracionbd\\sesionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\configuracionbd\\sesionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.intercambio\\dto\\funcionalidades\\notaresumendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCF39C98-FCC5-438E-9764-CFCCBE83E6E0}|BitacoraDocente.Intercambio\\BitacoraDocente.Intercambio.csproj|solutionrelative:bitacoradocente.intercambio\\dto\\funcionalidades\\notaresumendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\migrations\\20251123012130_creacion de todas las tablas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\migrations\\20251123012130_creacion de todas las tablas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|c:\\users\\fernandez\\desktop\\ultimo avance de bitacora docente\\bitacoradocente\\backend\\bitacoradocente.dominio\\migrations\\20251123072013_agregarfechaasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA2C23B-856D-4C90-A74A-2D1235E74B29}|BitacoraDocente.Dominio\\BitacoraDocente.Dominio.csproj|solutionrelative:bitacoradocente.dominio\\migrations\\20251123072013_agregarfechaasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AsistenciaDto.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\AsistenciaDto.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Intercambio\\Dto\\AsistenciaDto.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\AsistenciaDto.cs",
+              "RelativeToolTip": "BitacoraDocente.Intercambio\\Dto\\AsistenciaDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:21:18.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "competencia.fake.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\data\\competencia.fake.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\data\\competencia.fake.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\data\\competencia.fake.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\data\\competencia.fake.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:43:06.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cursos.fake.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\data\\cursos.fake.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\data\\cursos.fake.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\data\\cursos.fake.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\data\\cursos.fake.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:43:18.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompetenciaListPage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaListPage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\pages\\CompetenciaListPage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaListPage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\pages\\CompetenciaListPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:15:57.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "useCompetencia.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\hooks\\useCompetencia.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\hooks\\useCompetencia.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\hooks\\useCompetencia.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\hooks\\useCompetencia.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:23:44.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Navbar.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\Navbar.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\components\\Navbar.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\Navbar.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\components\\Navbar.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:30:05.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoadingPage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\LoadingPage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\components\\LoadingPage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\LoadingPage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\components\\LoadingPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:30:04.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\appsettings.json",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\appsettings.json",
+              "RelativeToolTip": "BitacoraDocente.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T01:18:33.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AsistenciaExtension.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\AsistenciaExtension.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Extensiones\\AsistenciaExtension.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\AsistenciaExtension.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Extensiones\\AsistenciaExtension.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:33:46.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAsistenciaServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\IAsistenciaServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\IAsistenciaServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\IAsistenciaServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\IAsistenciaServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:23:33.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AsistenciaServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\AsistenciaServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\AsistenciaServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\AsistenciaServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\AsistenciaServicio.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvycAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:27:56.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AsistenciaBD.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\AsistenciaBD.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\ConfiguracionBD\\AsistenciaBD.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\AsistenciaBD.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\ConfiguracionBD\\AsistenciaBD.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:12:44.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Asistencia.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Modelo\\Asistencia.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Modelo\\Asistencia.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Modelo\\Asistencia.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Modelo\\Asistencia.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:14:28.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CompetenciaEditPage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaEditPage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\pages\\CompetenciaEditPage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaEditPage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\pages\\CompetenciaEditPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:15:56.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CompetenciaCreatePage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaCreatePage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\pages\\CompetenciaCreatePage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\pages\\CompetenciaCreatePage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\pages\\CompetenciaCreatePage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:15:55.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "competencia.keys.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\api\\competencia.keys.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\api\\competencia.keys.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\api\\competencia.keys.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\api\\competencia.keys.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:23:57.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "competencia.api.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\api\\competencia.api.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\competencia\\api\\competencia.api.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\competencia\\api\\competencia.api.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\competencia\\api\\competencia.api.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T08:23:13.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "router.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\app\\router.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\app\\router.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\app\\router.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\app\\router.tsx",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:24:35.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CompetenciaExtension.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\CompetenciaExtension.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Extensiones\\CompetenciaExtension.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\CompetenciaExtension.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Extensiones\\CompetenciaExtension.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:21:38.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CompetenciaDto.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\CompetenciaDto.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Intercambio\\Dto\\CompetenciaDto.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\CompetenciaDto.cs",
+              "RelativeToolTip": "BitacoraDocente.Intercambio\\Dto\\CompetenciaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:21:10.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CompetenciaServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\CompetenciaServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\CompetenciaServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\CompetenciaServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\CompetenciaServicio.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAA4wLEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:20:25.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ICompetenciaServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\ICompetenciaServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\ICompetenciaServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\ICompetenciaServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\ICompetenciaServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:20:03.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CompetenciaController.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\CompetenciaController.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\Controllers\\CompetenciaController.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\CompetenciaController.cs",
+              "RelativeToolTip": "BitacoraDocente.API\\Controllers\\CompetenciaController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAmwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:19:10.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AsistenciaController.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\AsistenciaController.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\Controllers\\AsistenciaController.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\AsistenciaController.cs",
+              "RelativeToolTip": "BitacoraDocente.API\\Controllers\\AsistenciaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:04:30.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\AppDbContext.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\AppDbContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:40:47.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20251123072013_AgregarFechaAsistencia.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Migrations\\20251123072013_AgregarFechaAsistencia.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Migrations\\20251123072013_AgregarFechaAsistencia.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Migrations\\20251123072013_AgregarFechaAsistencia.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Migrations\\20251123072013_AgregarFechaAsistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:20:13.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EstudiantesListPage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantesListPage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudiantesListPage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantesListPage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudiantesListPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:30:39.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Sidebar.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\Sidebar.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\components\\Sidebar.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\Sidebar.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\components\\Sidebar.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:30:10.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UnidadDidacticaServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\UnidadDidacticaServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\UnidadDidacticaServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\UnidadDidacticaServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\UnidadDidacticaServicio.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowEkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:31:25.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EstudianteEditPage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudianteEditPage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudianteEditPage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudianteEditPage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudianteEditPage.tsx",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:36:34.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ErrorPage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\ErrorPage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\components\\ErrorPage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\components\\ErrorPage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\components\\ErrorPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:30:03.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EstudiantePage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePage.tsx",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:11:06.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EstudiantePanelPage.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePanelPage.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePanelPage.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePanelPage.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\pages\\EstudiantePanelPage.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:24:08.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AsistenciaSection.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\AsistenciaSection.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\components\\AsistenciaSection.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\AsistenciaSection.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\components\\AsistenciaSection.tsx",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:09:40.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "NotasSection.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\NotasSection.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\components\\NotasSection.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\NotasSection.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\components\\NotasSection.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:09:30.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DatosGenerales.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\DatosGenerales.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\components\\DatosGenerales.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\DatosGenerales.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\components\\DatosGenerales.tsx",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:09:15.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "useAsistencia.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\hooks\\useAsistencia.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\hooks\\useAsistencia.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\hooks\\useAsistencia.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\hooks\\useAsistencia.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:07:32.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Program.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\Program.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Program.cs",
+              "RelativeToolTip": "BitacoraDocente.API\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T01:26:42.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ObservacionesSection.tsx",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\ObservacionesSection.tsx",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\components\\ObservacionesSection.tsx",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\components\\ObservacionesSection.tsx",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\components\\ObservacionesSection.tsx",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:10:05.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "useNotas.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\hooks\\useNotas.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\hooks\\useNotas.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\hooks\\useNotas.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\hooks\\useNotas.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:07:21.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "asistencia.api.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\api\\asistencia.api.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\api\\asistencia.api.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\api\\asistencia.api.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\api\\asistencia.api.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:06:59.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "notas.api.ts",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\api\\notas.api.ts",
+              "RelativeDocumentMoniker": "..\\frontend\\src\\features\\estudiantes\\api\\notas.api.ts",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\frontend\\src\\features\\estudiantes\\api\\notas.api.ts",
+              "RelativeToolTip": "..\\frontend\\src\\features\\estudiantes\\api\\notas.api.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-23T05:06:48.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ObservacionController.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\ObservacionController.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\Controllers\\ObservacionController.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\ObservacionController.cs",
+              "RelativeToolTip": "BitacoraDocente.API\\Controllers\\ObservacionController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T01:39:02.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PlanificacionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\PlanificacionExtension.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Extensiones\\PlanificacionExtension.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\PlanificacionExtension.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Extensiones\\PlanificacionExtension.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T23:17:48.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EstudianteServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\EstudianteServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\EstudianteServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\EstudianteServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\EstudianteServicio.cs",
+              "ViewState": "AgIAAGkBAAAAAAAAAAAcwHABAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:32:42.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EstudianteController.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\EstudianteController.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\Controllers\\EstudianteController.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\EstudianteController.cs",
+              "RelativeToolTip": "BitacoraDocente.API\\Controllers\\EstudianteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T22:11:22.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UnidadDidactica.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Modelo\\UnidadDidactica.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Modelo\\UnidadDidactica.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Modelo\\UnidadDidactica.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Modelo\\UnidadDidactica.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T23:15:42.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20251123012130_Creacion de todas las tablas.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Migrations\\20251123012130_Creacion de todas las tablas.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Migrations\\20251123012130_Creacion de todas las tablas.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Migrations\\20251123012130_Creacion de todas las tablas.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Migrations\\20251123012130_Creacion de todas las tablas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T01:21:30.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "PlanificacionDto.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\PlanificacionDto.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Intercambio\\Dto\\PlanificacionDto.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\PlanificacionDto.cs",
+              "RelativeToolTip": "BitacoraDocente.Intercambio\\Dto\\PlanificacionDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T23:16:42.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UnidadDidacticaBD.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\UnidadDidacticaBD.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\ConfiguracionBD\\UnidadDidacticaBD.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\UnidadDidacticaBD.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\ConfiguracionBD\\UnidadDidacticaBD.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBQAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T23:16:17.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UnidadDidacticaExtension.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\UnidadDidacticaExtension.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Extensiones\\UnidadDidacticaExtension.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Extensiones\\UnidadDidacticaExtension.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Extensiones\\UnidadDidacticaExtension.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T23:15:58.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Planificacion.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Modelo\\Planificacion.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Modelo\\Planificacion.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Modelo\\Planificacion.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Modelo\\Planificacion.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:53:00.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PlanificacionServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\PlanificacionServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\PlanificacionServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\Implementacion\\PlanificacionServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\Implementacion\\PlanificacionServicio.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwGMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T22:12:49.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UnidadDidacticaController.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\UnidadDidacticaController.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\Controllers\\UnidadDidacticaController.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\UnidadDidacticaController.cs",
+              "RelativeToolTip": "BitacoraDocente.API\\Controllers\\UnidadDidacticaController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:46:59.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IUnidadDidacticaServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\IUnidadDidacticaServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\IUnidadDidacticaServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\IUnidadDidacticaServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\IUnidadDidacticaServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:30:55.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "PlanificacionController.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\PlanificacionController.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.API\\Controllers\\PlanificacionController.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.API\\Controllers\\PlanificacionController.cs",
+              "RelativeToolTip": "BitacoraDocente.API\\Controllers\\PlanificacionController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T22:09:03.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "NotaResumenDto.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\Funcionalidades\\NotaResumenDto.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Intercambio\\Dto\\Funcionalidades\\NotaResumenDto.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Intercambio\\Dto\\Funcionalidades\\NotaResumenDto.cs",
+              "RelativeToolTip": "BitacoraDocente.Intercambio\\Dto\\Funcionalidades\\NotaResumenDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T23:51:34.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "SesionBD.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\SesionBD.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\ConfiguracionBD\\SesionBD.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\SesionBD.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\ConfiguracionBD\\SesionBD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:18:17.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IEstudianteServicio.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\IEstudianteServicio.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\Servicios\\IEstudianteServicio.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\Servicios\\IEstudianteServicio.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\Servicios\\IEstudianteServicio.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAewBMAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T22:20:21.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AreaCurricularBD.cs",
+              "DocumentMoniker": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\AreaCurricularBD.cs",
+              "RelativeDocumentMoniker": "BitacoraDocente.Dominio\\ConfiguracionBD\\AreaCurricularBD.cs",
+              "ToolTip": "C:\\Users\\FERNANDEZ\\Desktop\\ultimo avance de bitacora docente\\BitacoraDocente\\backend\\BitacoraDocente.Dominio\\ConfiguracionBD\\AreaCurricularBD.cs",
+              "RelativeToolTip": "BitacoraDocente.Dominio\\ConfiguracionBD\\AreaCurricularBD.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T02:09:37.699Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

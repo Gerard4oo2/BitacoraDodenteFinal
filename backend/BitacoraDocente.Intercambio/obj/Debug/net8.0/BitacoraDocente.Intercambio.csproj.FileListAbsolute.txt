@@ -1,0 +1,35 @@
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.deps.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.AssemblyInfoInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.AssemblyInfo.cs
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.csproj.CoreCompileInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.sourcelink.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\refint\BitacoraDocente.Intercambio.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.Intercambio\obj\Debug\net8.0\ref\BitacoraDocente.Intercambio.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.deps.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.AssemblyInfoInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.AssemblyInfo.cs
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.csproj.CoreCompileInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.sourcelink.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\refint\BitacoraDocente.Intercambio.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\ref\BitacoraDocente.Intercambio.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.deps.json
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\bin\Debug\net8.0\BitacoraDocente.Intercambio.pdb
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.AssemblyInfoInputs.cache
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.AssemblyInfo.cs
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.csproj.CoreCompileInputs.cache
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\refint\BitacoraDocente.Intercambio.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\BitacoraDocente.Intercambio.pdb
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.Intercambio\obj\Debug\net8.0\ref\BitacoraDocente.Intercambio.dll

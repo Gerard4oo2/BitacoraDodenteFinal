@@ -1,0 +1,35 @@
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.deps.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.AssemblyInfoInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.AssemblyInfo.cs
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.csproj.CoreCompileInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.sourcelink.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\refint\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\ref\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.deps.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.AssemblyInfoInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.AssemblyInfo.cs
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.csproj.CoreCompileInputs.cache
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.sourcelink.json
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\refint\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.pdb
+C:\Users\Landry\Documentos\Universidad\04_Cuarto ciclo\Procesos de Software\Proyecto\astrodev-branch\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\ref\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.deps.json
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\bin\Debug\net8.0\BitacoraDocente.CapaAuxiliar.pdb
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.AssemblyInfoInputs.cache
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.AssemblyInfo.cs
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.csproj.CoreCompileInputs.cache
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\refint\BitacoraDocente.CapaAuxiliar.dll
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\BitacoraDocente.CapaAuxiliar.pdb
+C:\Users\FERNANDEZ\Desktop\ultimo avance de bitacora docente\BitacoraDocente\backend\BitacoraDocente.CapaAuxiliar\obj\Debug\net8.0\ref\BitacoraDocente.CapaAuxiliar.dll

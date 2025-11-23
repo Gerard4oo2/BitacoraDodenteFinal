@@ -1,0 +1,1433 @@
+[
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AreaCurricularController",
+    "Method": "Agregar",
+    "RelativePath": "api/AreaCurricular",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.General.AreaCurricularDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.General.AreaCurricularDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AreaCurricularController",
+    "Method": "Obtener",
+    "RelativePath": "api/AreaCurricular/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.General.AreaCurricularDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AreaCurricularController",
+    "Method": "Modificar",
+    "RelativePath": "api/AreaCurricular/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.General.AreaCurricularDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.General.AreaCurricularDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AreaCurricularController",
+    "Method": "Eliminar",
+    "RelativePath": "api/AreaCurricular/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AreaCurricularController",
+    "Method": "Listar",
+    "RelativePath": "api/AreaCurricular/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.General.AreaCurricularDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AsistenciaController",
+    "Method": "Agregar",
+    "RelativePath": "api/Asistencia",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.AsistenciaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.AsistenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AsistenciaController",
+    "Method": "Obtener",
+    "RelativePath": "api/Asistencia/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.AsistenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AsistenciaController",
+    "Method": "Modificar",
+    "RelativePath": "api/Asistencia/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.AsistenciaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.AsistenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AsistenciaController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Asistencia/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.AsistenciaController",
+    "Method": "Listar",
+    "RelativePath": "api/Asistencia/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.AsistenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CapacidadController",
+    "Method": "Agregar",
+    "RelativePath": "api/Capacidad",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.CapacidadDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.CapacidadDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CapacidadController",
+    "Method": "Obtener",
+    "RelativePath": "api/Capacidad/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.CapacidadDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CapacidadController",
+    "Method": "Modificar",
+    "RelativePath": "api/Capacidad/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.CapacidadDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.CapacidadDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CapacidadController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Capacidad/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CapacidadController",
+    "Method": "Listar",
+    "RelativePath": "api/Capacidad/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.CapacidadDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CompetenciaController",
+    "Method": "Agregar",
+    "RelativePath": "api/Competencia",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.CompetenciaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.CompetenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CompetenciaController",
+    "Method": "Obtener",
+    "RelativePath": "api/Competencia/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.CompetenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CompetenciaController",
+    "Method": "Modificar",
+    "RelativePath": "api/Competencia/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.CompetenciaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.CompetenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CompetenciaController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Competencia/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.CompetenciaController",
+    "Method": "Listar",
+    "RelativePath": "api/Competencia/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.CompetenciaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.DesempenioController",
+    "Method": "Agregar",
+    "RelativePath": "api/Desempenio",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.DesempenioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.DesempenioDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.DesempenioController",
+    "Method": "Obtener",
+    "RelativePath": "api/Desempenio/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.DesempenioDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.DesempenioController",
+    "Method": "Modificar",
+    "RelativePath": "api/Desempenio/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.DesempenioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.DesempenioDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.DesempenioController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Desempenio/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.DesempenioController",
+    "Method": "Listar",
+    "RelativePath": "api/Desempenio/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.DesempenioDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "Agregar",
+    "RelativePath": "api/Estudiante",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.EstudianteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.EstudianteDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "GetResumenActual",
+    "RelativePath": "api/Estudiante/{estudianteId}/asistencia/actual",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estudianteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.Funcionalidades.EstudianteResumenDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "Obtener",
+    "RelativePath": "api/Estudiante/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.EstudianteDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "Modificar",
+    "RelativePath": "api/Estudiante/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.EstudianteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.EstudianteDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Estudiante/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "GetAsistenciaResumen",
+    "RelativePath": "api/Estudiante/{id}/asistencia/{anioEscolar}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "anioEscolar",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.Funcionalidades.AsistenciaResumenDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "GetNotasActuales",
+    "RelativePath": "api/Estudiante/{id}/notas/anual",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.Funcionalidades.NotasAnualesDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "GetNotasPorAnio",
+    "RelativePath": "api/Estudiante/{id}/notas/anual/{anio}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "anio",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.Funcionalidades.NotasAnualesDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.EstudianteController",
+    "Method": "Listar",
+    "RelativePath": "api/Estudiante/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.EstudianteDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.ObservacionController",
+    "Method": "Agregar",
+    "RelativePath": "api/Observacion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.ObservacionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.ObservacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.ObservacionController",
+    "Method": "Obtener",
+    "RelativePath": "api/Observacion/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.ObservacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.ObservacionController",
+    "Method": "Modificar",
+    "RelativePath": "api/Observacion/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.ObservacionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.ObservacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.ObservacionController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Observacion/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.ObservacionController",
+    "Method": "Listar",
+    "RelativePath": "api/Observacion/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.ObservacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.PlanificacionController",
+    "Method": "Agregar",
+    "RelativePath": "api/Planificacion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.PlanificacionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.PlanificacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.PlanificacionController",
+    "Method": "Obtener",
+    "RelativePath": "api/Planificacion/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.PlanificacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.PlanificacionController",
+    "Method": "Modificar",
+    "RelativePath": "api/Planificacion/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.PlanificacionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.PlanificacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.PlanificacionController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Planificacion/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.PlanificacionController",
+    "Method": "Listar",
+    "RelativePath": "api/Planificacion/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.PlanificacionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.SesionController",
+    "Method": "Agregar",
+    "RelativePath": "api/Sesion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.SesionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.SesionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.SesionController",
+    "Method": "Obtener",
+    "RelativePath": "api/Sesion/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.SesionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.SesionController",
+    "Method": "Modificar",
+    "RelativePath": "api/Sesion/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.SesionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.SesionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.SesionController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Sesion/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.SesionController",
+    "Method": "Listar",
+    "RelativePath": "api/Sesion/listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.SesionDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.UnidadDidacticaController",
+    "Method": "Agregar",
+    "RelativePath": "api/UnidadDidactica",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.UnidadDidacticaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.UnidadDidacticaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.UnidadDidacticaController",
+    "Method": "Obtener",
+    "RelativePath": "api/UnidadDidactica/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.UnidadDidacticaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.UnidadDidacticaController",
+    "Method": "Modificar",
+    "RelativePath": "api/UnidadDidactica/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BitacoraDocente.Intercambio.Dto.UnidadDidacticaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[BitacoraDocente.Intercambio.Dto.UnidadDidacticaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.UnidadDidacticaController",
+    "Method": "Eliminar",
+    "RelativePath": "api/UnidadDidactica/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.UnidadDidacticaController",
+    "Method": "Listar",
+    "RelativePath": "api/UnidadDidactica/listar/{planificacionId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "planificacionId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitacoraDocente.Intercambio.Dto.General.ResultadoOperacion\u00601[[System.Collections.Generic.List\u00601[[BitacoraDocente.Intercambio.Dto.UnidadDidacticaDto, BitacoraDocente.Intercambio, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitacoraDocente.API.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitacoraDocente.API.WeatherForecast, BitacoraDocente.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

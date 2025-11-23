@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\BitacoraDocente.Intercambio",
+    "\\backend\\BitacoraDocente.Intercambio\\Dto",
+    "\\frontend",
+    "\\frontend\\src",
+    "\\frontend\\src\\features",
+    "\\frontend\\src\\features\\competencia",
+    "\\frontend\\src\\features\\competencia\\api",
+    "\\frontend\\src\\features\\competencia\\data",
+    "\\frontend\\src\\features\\competencia\\hooks",
+    "\\frontend\\src\\features\\competencia\\pages"
+  ],
+  "PreviewInSolutionExplorer": false
+}
